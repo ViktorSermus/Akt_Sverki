@@ -1,0 +1,17 @@
+quality_targets:
+  precision_min: 0.95
+  recall_min: 0.85
+  manual_review_share_max: 0.30
+
+matching_thresholds:
+  exact_match_confidence: 1.00
+  auto_match_min_confidence: 0.92
+  review_min_confidence: 0.60
+
+tolerances:
+  amount_abs_tolerance: 1.00
+  date_day_tolerance: 3
+
+validation_rules:
+  missing_core_field_rate_max: 0.05
+  parsing_error_rate_max: 0.03
